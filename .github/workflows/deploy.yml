@@ -1,4 +1,4 @@
-# https://nuxt.com/deploy/github-pages
+# Deploy static Nuxt build to the gh-pages branch (Deploy from a branch).
 name: Deploy Nuxt App to GitHub Pages
 
 on:
@@ -12,12 +12,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
+  build-deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v7
-        with:
-          persist-credentials: false
       - run: corepack enable
       - uses: actions/setup-node@v7
         with:
@@ -26,21 +26,9 @@ jobs:
       - run: npm ci
       # User site emilkramar.github.io → base URL is /
       - run: npx nuxt build --preset github_pages
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v5
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v4
         with:
-          path: ./.output/public
-
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v5
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./.output/public
+          force_orphan: true
