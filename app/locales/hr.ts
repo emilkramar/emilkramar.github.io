@@ -2,7 +2,7 @@ export default {
   meta: {
     title: 'Emil Kramar — Fullstack developer',
     description:
-      'Fullstack developer koji radi s Angularom, Nuxtom i NestJS-om — CRM, SaaS i produkti od kraja do kraja, uz AI agente u workflowu.',
+      'Fullstack developer koji radi s Angularom, Nuxtom i NestJS-om — CRM, SaaS i produkti od kraja do kraja, uz AI agente u tijeku rada.',
   },
   nav: {
     work: 'Radovi',
@@ -15,7 +15,7 @@ export default {
     eyebrow: 'Fullstack · Angular · Nuxt · NestJS',
     role: 'Fullstack developer',
     summary:
-      'Gradim produkte od kraja do kraja u Angularu, Nuxtu i NestJS-u — a AI agente koristim kao dio načina rada: brže istraživanje, scaffolding i isporuka.',
+      'Razvijam cjelovite web aplikacije u Angularu, Nuxtu i NestJS-u. Alate umjetne inteligencije koristim kao sastavni dio radnog procesa za brže istraživanje, postavljanje početne strukture projekta i isporuku gotovih rješenja.',
     viewWork: 'Pogledaj radove',
     about: 'O meni',
     available: 'Tražim posao',
@@ -29,7 +29,7 @@ export default {
         title: 'Sentrall',
         eyebrow: 'Osobni projekt · Fullstack SaaS',
         blurb:
-          'SaaS koji samostalno kreiram — Angular na frontendu, NestJS na backendu. Multi-company platforma s auth/2FA, RBAC-om, billingom i dashboardima.',
+          'SaaS koji samostalno gradim — Angular na frontendu, NestJS na backendu. Multi-company platforma s authom/2FA, RBAC-om, billingom i dashboardima.',
         visual: 'SENTRALL',
         tone: 'from-accent-plum/50 via-charcoal to-ink',
         slug: 'sentrall',
@@ -49,7 +49,7 @@ export default {
         title: 'CRM sustav',
         eyebrow: '2022 – 2025',
         blurb:
-          'Razvijao sam enterprise CRM od 2022. do 2025. s Angularom, TypeScriptom, RxJS-om i REST API-jima — ponovno iskoristive UI komponente i jasniji poslovni workflowi.',
+          'Razvijao sam enterprise CRM od 2022. do 2025. s Angularom, TypeScriptom, RxJS-om i REST API-jima — ponovno iskoristive UI komponente i jasnije poslovne tijekove rada.',
         visual: 'CRM SYSTEM',
         tone: 'from-accent-honey/80 via-accent-coral/60 to-accent-plum/70',
       },
@@ -57,7 +57,7 @@ export default {
         title: 'SHIELD',
         eyebrow: 'Nuxt 4 · Real-time ops',
         blurb:
-          'Vue 3 / Nuxt 4 sučelja s Tailwindom, server rutama i RBAC-om. Mapbox GL, deck.gl, Three.js i Mol* za geospatial operacije i molekularnu vizualizaciju.',
+          'Vue 3 / Nuxt 4 sučelja s Tailwindom, serverskim rutama i RBAC-om. Mapbox GL, deck.gl, Three.js i Mol* za geoprostorne operacije i molekularnu vizualizaciju.',
         visual: 'SHIELD',
         tone: 'from-accent-ember/85 via-charcoal to-ink',
         href: 'https://prepaireshield.com/',
@@ -82,19 +82,19 @@ export default {
     overview: {
       title: 'Pregled',
       body:
-        'Sentrall je moj SaaS: tvrtke dobivaju workspace za klijente, projekte, ljude i naplatu. Vodim cijeli stack — produktne odluke, UI arhitekturu, API, model podataka i demo iskustvo — da recruiteri vide kako isporučujem stvaran produkt, ne samo tutorial.',
+        'Sentrall je moj SaaS proizvod koji tvrtkama pruža središnje mjesto za upravljanje klijentima, projektima, timom i naplatom. Vodio sam cjelokupan razvoj — od produktnih odluka i arhitekture korisničkog sučelja do API-ja, modela podataka i probne verzije — kako bi poslodavci i regruteri odmah vidjeli kako gradim i isporučujem stvaran proizvod, a ne tek pokaznu vježbu.',
     },
     built: {
       title: 'Što sam napravio',
       items: [
-        'Multi-tenant shell: registracija, verifikacija emaila, onboarding tvrtke, tenant switcher s JWT-om i izolacijom',
-        'Detaljan RBAC: katalog permisija, scopeovi, custom role, invitei i route guardi',
-        'Auth: access/refresh tokeni, 2FA, reset lozinke i verifikacija emaila',
-        'Stripe billing: free trial, planovi i sjedala, Checkout / Customer Portal, webhookovi, soft paywall',
-        'CRM: klijenti, kontakti, tagovi, aktivnosti, datoteke i merge',
-        'Projekti: kanban i Gantt, podzadaci, komentari, time tracking, milestonei i financije projekta',
-        'HR: organigram, prisutnost, odsustva i odobrenja, skillovi, radni kalendari, dokumenti',
-        'Osobni dashboardi s katalogom widgeta, chat, notifikacije i klijentski portal',
+        'Multi-tenant shell: registracija, verifikacija e-pošte, onboarding tvrtke, tenant switcher s JWT-om i izolacijom',
+        'Detaljan RBAC: katalog dozvola, opsezi, prilagođene uloge, pozivnice i route guardi',
+        'Auth: access/refresh tokeni, 2FA, reset lozinke i verifikacija e-pošte',
+        'Stripe billing: besplatno probno razdoblje, planovi i sjedala, Checkout / Customer Portal, webhookovi, soft paywall',
+        'CRM: klijenti, kontakti, oznake, aktivnosti, datoteke i spajanje zapisa',
+        'Projekti: kanban i Gantt, podzadaci, komentari, praćenje vremena, prekretnice i financije projekta',
+        'HR: organigram, prisutnost, odsustva i odobrenja, vještine, radni kalendari, dokumenti',
+        'Osobni dashboardi s katalogom widgeta, chat, obavijesti i klijentski portal',
       ],
     },
     stack: {
@@ -125,7 +125,7 @@ export default {
     demo: {
       title: 'Isprobaj demo',
       body:
-        'Otvori live frontend i prijavi se demo računom. Radi u demo načinu sa seed podacima, tako da možeš proći kroz produkt bez lokalnog backenda.',
+        'Otvori live frontend i prijavi se demo računom. Radi u demo načinu s unaprijed pripremljenim podacima, tako da možeš proći kroz produkt bez lokalnog backenda.',
       urlLabel: 'Otvori live demo',
       emailLabel: 'Email',
       passwordLabel: 'Lozinka',
@@ -144,7 +144,7 @@ export default {
       eyebrow: 'Desktop produkt · od dizajna do printa',
       title: 'F.A.S.T. RPM',
       summary:
-        'Rapid Prototyping and Manufacturing — desktop aplikacija koja vodi geometriju zrakoplova od intakea i CAD-a kroz aero simulaciju, strukturalnu analizu i print, kao jedan pipeline.',
+        'Rapid Prototyping and Manufacturing — desktop aplikacija koja vodi geometriju zrakoplova od unosa zahtjeva i CAD-a kroz aero simulaciju, strukturalnu analizu i print, kao jedan pipeline.',
       back: 'Natrag na radove',
     },
     gallery: {
@@ -153,12 +153,12 @@ export default {
         {
           src: '/images/rpm/rpm-dashboard.jpeg',
           alt: 'F.A.S.T. RPM dashboard sa statistikama projekata i Interceptor II pregledom',
-          caption: 'Dashboard — hub projekata, broj simulacija i zadnji rad na airframeu.',
+          caption: 'Dashboard — središte projekata, broj simulacija i zadnji rad na airframeu.',
         },
         {
           src: '/images/rpm/rpm-cad.jpeg',
           alt: 'F.A.S.T. RPM Studio CAD prikaz multi-rotor airframea',
-          caption: 'Studio — uređivanje airframea u 3D-u na Design koraku pipelinea.',
+          caption: 'Studio — uređivanje airframea u 3D-u u Design koraku pipelinea.',
         },
         {
           src: '/images/rpm/rpm-streamlines.jpeg',
@@ -170,7 +170,7 @@ export default {
     overview: {
       title: 'Pregled',
       body:
-        'RPM je Electron desktop produkt za F.A.S.T. Manufacturing. Pokriva cijeli tok: unos zahtjeva, generiranje i uređivanje geometrije, vanjski aero CFD i strukturalni FEA, zatim slice i slanje print jobova. Solveri se skinu pri prvom setupu; projekti i artefakti žive na disku u Electron userData. Radio sam na desktop shellu, Studio UI-ju, IPC ugovorima i načinu na koji se CAD, simulacija i print spajaju u jedan workflow.',
+        'RPM je Electron desktop produkt za F.A.S.T. Manufacturing. Pokriva cijeli tok: unos zahtjeva, generiranje i uređivanje geometrije, vanjski aero CFD i strukturalni FEA, zatim slice i slanje print jobova. Solveri se skinu pri prvom postavljanju; projekti i artefakti žive na disku u Electron userData. Radio sam na desktop shellu, Studio UI-ju, IPC ugovorima i načinu na koji se CAD, simulacija i print spajaju u jedan tijek rada.',
     },
     pipeline: {
       title: 'Kako je spojeno',
@@ -197,7 +197,7 @@ export default {
         },
         {
           step: 'Remote',
-          body: 'Po želji, phone app može voziti isti tok preko sigurne cloud veze — korisno kad nisi za desktopom.',
+          body: 'Po želji, mobilna aplikacija može pokretati isti tok preko sigurne cloud veze — korisno kad nisi za računalom.',
         },
       ],
     },
@@ -205,13 +205,13 @@ export default {
       title: 'Što sam napravio',
       items: [
         'Desktop app shell za više platformi — instalacije za Linux, Windows i macOS',
-        'Glavni ekrani produkta: dashboard, unos projekta, 3D studio, setup simulacije i postavke',
+        'Glavni ekrani produkta: dashboard, unos projekta, 3D studio, postavljanje simulacije i postavke',
         'Sigurna veza između UI-ja i desktop servisa, uz projekte spremljene lokalno na računalu',
         'Ugrađeni 3D editor i viewport za pregled i podešavanje geometrije airframea',
         'Simulacije strujanja i strukture u istom studio toku, s rezultatima prikazanim u kontekstu',
-        'Put do printa koji pripremi model i pošalje job na podržane 3D printere iz projekta',
-        'Opcionalni phone remote da se isti workflow može voziti i izvan desktopa',
-        'Automatske provjere i testovi da packaging i ključni tokovi ostanu pouzdani kako app raste',
+        'Put do printa koji priprema model i šalje job na podržane 3D printere iz projekta',
+        'Opcionalni phone remote da se isti tijek rada može pokretati i izvan desktopa',
+        'Automatske provjere i testovi da packaging i ključni tokovi ostanu pouzdani kako aplikacija raste',
       ],
     },
     stack: {
@@ -255,7 +255,7 @@ export default {
   about: {
     title: 'O meni',
     lead:
-      'Imam 4+ godine iskustva na CRM-u, SaaS-u i web produktima. Svakodnevni stack mi je Angular, Nuxt i NestJS. AI agente koristim kao normalan dio procesa — za istraživanje, scaffolding i bržu isporuku — a i dalje sam odgovoran za arhitekturu, kvalitetu i što završi u produkciji.',
+      'Imam više od četiri godine iskustva u razvoju CRM sustava, SaaS platformi i web aplikacija, a svakodnevno radim u Angularu, Nuxtu i NestJS-u. AI agente koristim kao redovan dio posla za brže istraživanje, pripremu temelja projekta i isporuku, dok konačnu odgovornost za arhitekturu, kvalitetu koda i sve što ide u produkciju preuzimam osobno.',
     based: 'Živim i radim u Osijeku, Hrvatska',
     skillsTitle: 'Vještine',
     skills: [
@@ -277,13 +277,13 @@ export default {
           'Razvoj i održavanje enterprise CRM značajki s Angularom, TypeScriptom, RxJS-om, REST API-jima, Angular Materialom i PrimeNG-om.',
           'Izrada SEO-prijateljskih web stranica, one-pagera i online trgovina s Nuxtom (uključujući Nuxt 4), Vue.js-om, SCSS-om i WordPressom.',
           'Integracija Mapboxa, MolStara, Three.js-a i GSAP-a za karte, 3D vizualizaciju i animacije u Nuxt aplikacijama.',
-          'Skalabilne, responzivne UI komponente i suradnja s dizajnom, backendom, QA-om i productom u Agile okruženju.',
+          'Izrada skalabilnih, responzivnih UI komponenti i suradnja s dizajnom, backendom, QA-om i productom u Agile okruženju.',
         ],
       },
     ],
   },
   contact: {
-    title: 'Hajde da napravimo nešto jasno i dugovječno.',
+    title: 'Hajdemo napraviti nešto jasno i dugovječno.',
     email: 'emil.kramar96@gmail.com',
     phone: '095 536 6580',
     linkedin: 'linkedin.com/in/emil-kramar',
