@@ -2,7 +2,7 @@ export default {
   meta: {
     title: 'Emil Kramar — Fullstack Developer',
     description:
-      'Fullstack NestJS developer based in Osijek. Frontend with Angular and Nuxt, backend with NestJS — CRM, SaaS, and e-commerce.',
+      'Fullstack developer shipping with Angular, Nuxt, and NestJS — CRM, SaaS, and product work end to end, with AI agents in the workflow.',
   },
   nav: {
     work: 'Work',
@@ -12,10 +12,10 @@ export default {
     cta: 'Get in touch',
   },
   hero: {
-    eyebrow: 'Fullstack NestJS developer · Osijek',
+    eyebrow: 'Fullstack · Angular · Nuxt · NestJS',
     role: 'Fullstack Developer',
     summary:
-      'Fullstack developer focused on NestJS backends with Angular and Nuxt on the frontend — shipping CRM, SaaS, and e-commerce end to end.',
+      'I build products end to end across Angular, Nuxt, and NestJS — and I use AI agents as part of how I design, ship, and iterate faster.',
     viewWork: 'View work',
     about: 'About me',
     available: 'Open to work',
@@ -255,13 +255,13 @@ export default {
   about: {
     title: 'About me',
     lead:
-      'I have 4+ years of experience. I’ve worked on a CRM system, various one-pager websites and webshops with Nuxt and WordPress, and I build SaaS as a fullstack developer — Angular on the frontend, NestJS on the backend.',
+      'I have 4+ years of experience across CRM, SaaS, and web products. My day-to-day stack is Angular, Nuxt, and NestJS. I work with AI agents as a normal part of the process — for exploration, scaffolding, and speeding up delivery — while I still own architecture, quality, and what ships.',
     based: 'Based in Osijek, Croatia',
     skillsTitle: 'Skills',
     skills: [
       'Frontend: Angular · Nuxt',
       'Backend: NestJS',
-      'Also: WordPress · TypeScript',
+      'Workflow: AI agents · TypeScript',
     ],
     languagesTitle: 'Languages',
     languages: ['Croatian', 'English'],
@@ -288,7 +288,7 @@ export default {
     phone: '095 536 6580',
     linkedin: 'linkedin.com/in/emil-kramar',
     github: 'github.com/emilkramar',
-    footerNote: 'Fullstack developer · Angular · Nuxt · NestJS',
+    footerNote: 'Fullstack · Angular · Nuxt · NestJS · AI agents',
   },
   lang: {
     en: 'EN',
