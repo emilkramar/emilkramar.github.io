@@ -71,16 +71,13 @@ useHead(() => ({
     </section>
 
     <section id="work" class="mx-auto max-w-[1280px] px-6 py-[var(--spacing-section)]">
-      <div class="mb-10 flex items-end justify-between gap-6">
+      <div class="mb-10">
         <h2 class="type-heading-l">
           {{ t.work.title }}
         </h2>
-        <p class="type-eyebrow hidden sm:block">
-          {{ t.work.eyebrow }}
-        </p>
       </div>
 
-      <ul class="grid gap-6 md:grid-cols-3">
+      <ul class="grid gap-6 md:grid-cols-2">
         <WorkProjectCard
           v-for="project in t.work.projects"
           :key="project.title"
@@ -90,8 +87,9 @@ useHead(() => ({
           :visual="project.visual"
           :tone="project.tone"
           :slug="'slug' in project ? project.slug : undefined"
+          :href="'href' in project ? project.href : undefined"
           :image="'image' in project ? project.image : undefined"
-          :case-label="'slug' in project ? t.sentrall.hero.openCase : undefined"
+          :case-label="'slug' in project ? t.work.openCase : 'href' in project ? t.work.visitSite : undefined"
         />
       </ul>
     </section>

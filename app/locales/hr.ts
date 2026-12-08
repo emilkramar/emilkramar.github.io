@@ -22,7 +22,8 @@ export default {
   },
   work: {
     title: 'Odabrani radovi',
-    eyebrow: 'Stvarni proizvodi, isporučeno',
+    openCase: 'Pogledaj case study',
+    visitSite: 'Posjeti stranicu',
     projects: [
       {
         title: 'Sentrall',
@@ -33,6 +34,16 @@ export default {
         tone: 'from-accent-plum/50 via-charcoal to-ink',
         slug: 'sentrall',
         image: '/images/sentrall_dashboard.png',
+      },
+      {
+        title: 'F.A.S.T. RPM',
+        eyebrow: 'Electron · Dizajn → CFD → FEA → Print',
+        blurb:
+          'Desktop aplikacija za cijeli tok od dizajna do printa — Cascade Studio CAD, OpenFOAM aero, CalculiX/Gmsh FEA i Python print sidecar (Moonraker / Bambu), na Electronu, Reactu 19 i Tailwindu.',
+        visual: 'F.A.S.T. RPM',
+        tone: 'from-accent-ember/50 via-charcoal to-accent-plum/60',
+        slug: 'rpm',
+        image: '/images/rpm/rpm-dashboard.jpeg',
       },
       {
         title: 'CRM sustav',
@@ -48,7 +59,8 @@ export default {
         blurb:
           'Vue 3 / Nuxt 4 sučelja s Tailwindom, server rutama i RBAC-om. Mapbox GL, deck.gl, Three.js i Mol* za geospatial operacije i molekularnu vizualizaciju.',
         visual: 'SHIELD',
-        tone: 'from-accent-marigold/70 via-accent-honey/50 to-accent-ember/40',
+        tone: 'from-accent-ember/85 via-charcoal to-ink',
+        href: 'https://prepaireshield.com/',
       },
     ],
   },
@@ -120,6 +132,124 @@ export default {
       email: 'ana.demo@sentrall.com',
       password: 'demo',
       url: 'https://sentrall-frontend.vercel.app/auth/login',
+    },
+  },
+  rpm: {
+    meta: {
+      title: 'F.A.S.T. RPM — Case study · Emil Kramar',
+      description:
+        'Electron desktop aplikacija za dizajn → CFD → FEA → print — Cascade Studio CAD, OpenFOAM aero, CalculiX/Gmsh FEA i Python print sidecar.',
+    },
+    hero: {
+      eyebrow: 'Desktop produkt · od dizajna do printa',
+      title: 'F.A.S.T. RPM',
+      summary:
+        'Rapid Prototyping and Manufacturing — desktop aplikacija koja vodi geometriju zrakoplova od intakea i CAD-a kroz aero simulaciju, strukturalnu analizu i print, kao jedan pipeline.',
+      back: 'Natrag na radove',
+    },
+    gallery: {
+      title: 'Ekrani produkta',
+      items: [
+        {
+          src: '/images/rpm/rpm-dashboard.jpeg',
+          alt: 'F.A.S.T. RPM dashboard sa statistikama projekata i Interceptor II pregledom',
+          caption: 'Dashboard — hub projekata, broj simulacija i zadnji rad na airframeu.',
+        },
+        {
+          src: '/images/rpm/rpm-cad.jpeg',
+          alt: 'F.A.S.T. RPM Studio CAD prikaz multi-rotor airframea',
+          caption: 'Studio — uređivanje airframea u 3D-u na Design koraku pipelinea.',
+        },
+        {
+          src: '/images/rpm/rpm-streamlines.jpeg',
+          alt: 'F.A.S.T. RPM CFD vizualizacija strujanja s aero očitavanjem',
+          caption: 'Simulacija — strujanje zraka oko dizajna s očitavanjem otpora i uzgona u kontekstu.',
+        },
+      ],
+    },
+    overview: {
+      title: 'Pregled',
+      body:
+        'RPM je Electron desktop produkt za F.A.S.T. Manufacturing. Pokriva cijeli tok: unos zahtjeva, generiranje i uređivanje geometrije, vanjski aero CFD i strukturalni FEA, zatim slice i slanje print jobova. Solveri se skinu pri prvom setupu; projekti i artefakti žive na disku u Electron userData. Radio sam na desktop shellu, Studio UI-ju, IPC ugovorima i načinu na koji se CAD, simulacija i print spajaju u jedan workflow.',
+    },
+    pipeline: {
+      title: 'Kako je spojeno',
+      items: [
+        {
+          step: 'Intake',
+          body: 'Otvaraš projekt i opišeš što zrakoplov treba raditi. Aplikacija pomaže pretvoriti te ciljeve u prvi 3D oblik spreman za dizajn i simulaciju.',
+        },
+        {
+          step: 'Design / Studio',
+          body: 'Taj oblik otvaraš u ugrađenom 3D editoru, podešavaš dijelove i raspored, a sve ostaje u jednom dijeljenom projektu da kasniji koraci uvijek koriste istu geometriju.',
+        },
+        {
+          step: 'CFD',
+          body: 'Pokreće se simulacija strujanja zraka oko dizajna — vidiš kako zrak teče te jednostavne vrijednosti za otpor i uzgon, bez izlaska iz aplikacije.',
+        },
+        {
+          step: 'FEA',
+          body: 'Zatim strukturalne provjere pokažu kako konstrukcija drži opterećenje. Isti projekt, sljedeći korak u nizu — ne zaseban alat.',
+        },
+        {
+          step: 'Print',
+          body: 'Kad je dizajn spreman, aplikacija ga pripremi za 3D print i može poslati job na podržane printere iz istog projekta.',
+        },
+        {
+          step: 'Remote',
+          body: 'Po želji, phone app može voziti isti tok preko sigurne cloud veze — korisno kad nisi za desktopom.',
+        },
+      ],
+    },
+    built: {
+      title: 'Što sam napravio',
+      items: [
+        'Desktop app shell za više platformi — instalacije za Linux, Windows i macOS',
+        'Glavni ekrani produkta: dashboard, unos projekta, 3D studio, setup simulacije i postavke',
+        'Sigurna veza između UI-ja i desktop servisa, uz projekte spremljene lokalno na računalu',
+        'Ugrađeni 3D editor i viewport za pregled i podešavanje geometrije airframea',
+        'Simulacije strujanja i strukture u istom studio toku, s rezultatima prikazanim u kontekstu',
+        'Put do printa koji pripremi model i pošalje job na podržane 3D printere iz projekta',
+        'Opcionalni phone remote da se isti workflow može voziti i izvan desktopa',
+        'Automatske provjere i testovi da packaging i ključni tokovi ostanu pouzdani kako app raste',
+      ],
+    },
+    stack: {
+      title: 'Tech stack',
+      desktop: {
+        title: 'Desktop & UI',
+        items: [
+          'Electron 35',
+          'electron-vite · electron-builder',
+          'React 19',
+          'React Router (hash)',
+          'Tailwind CSS v4',
+          'shadcn/ui',
+          'Zustand · TanStack Query',
+          'React Hook Form + Zod',
+        ],
+      },
+      simulation: {
+        title: '3D & simulacija',
+        items: [
+          'Three.js · React Three Fiber',
+          'Cascade Studio (cascade-core)',
+          '@xyflow/react',
+          'OpenFOAM v2506',
+          'CalculiX + Gmsh',
+          'Ollama (intake agent)',
+        ],
+      },
+      print: {
+        title: 'Print & remote',
+        items: [
+          'Python · FastAPI sidecar',
+          'fastrapid-print',
+          'Moonraker / Bambu',
+          'Outbound Spark agent',
+          'Cloud pairing · Flutter remote',
+        ],
+      },
     },
   },
   about: {
