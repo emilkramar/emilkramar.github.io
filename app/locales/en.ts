@@ -255,7 +255,7 @@ export default {
   about: {
     title: 'About me',
     lead:
-      'I have 4+ years of experience across CRM, SaaS, and web products. My day-to-day stack is Angular, Nuxt, and NestJS. I work with AI agents as a normal part of the process — for exploration, scaffolding, and speeding up delivery — while I still own architecture, quality, and what ships.',
+      'I have more than four years of experience developing CRM systems, SaaS platforms, and web applications, and I work daily with Angular, Nuxt, and NestJS. I use AI agents as a regular part of my work for faster research, project scaffolding, and delivery, while I personally retain final responsibility for architecture, code quality, and everything that ships to production.',
     based: 'Based in Osijek, Croatia',
     skillsTitle: 'Skills',
     skills: [
