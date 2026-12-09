@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="40" x2="720" y2="960" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a1810"/>
+      <stop offset="0.45" stop-color="#47484f"/>
+      <stop offset="1" stop-color="#1a1a1a"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="220" y1="180" x2="580" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffea8f" stop-opacity="0.55"/>
+      <stop offset="0.5" stop-color="#ff9365" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8a3a6f" stop-opacity="0.4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <ellipse cx="400" cy="420" rx="260" ry="300" fill="url(#glow)"/>
+  <circle cx="400" cy="340" r="118" fill="#f1f1f1" fill-opacity="0.92"/>
+  <path d="M220 820c40-140 120-210 180-210s140 70 180 210" fill="#f1f1f1" fill-opacity="0.92"/>
+  <text x="400" y="940" text-anchor="middle" fill="#ffffff" fill-opacity="0.55" font-family="system-ui,sans-serif" font-size="28" font-weight="500" letter-spacing="4">YOUR PHOTO</text>
+</svg>
